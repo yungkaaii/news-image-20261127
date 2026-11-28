@@ -11,7 +11,7 @@ one image, built for the
 
 ## The image
 
-31 verified stories from 29 places, drawn as a newspaper front page:
+37 verified stories from 36 places, drawn as a newspaper front page:
 
 - **Lead — Gulf of Oman:** a U.S. jet disables the Palau-flagged bulk
   carrier *Pacific Archer* after it tried to run the blockade of Iranian
@@ -23,17 +23,19 @@ one image, built for the
 - **Politics:** Spain votes Sunday, New Zealand's coalition falls one seat
   short, the EU budget deadlock, Germany's record defence budget, Estonia
   closing its Russia crossings, Mexico's DEA complaint, Venezuela repealing
-  its opposition ban, Canada's Quebec symbols ruling.
+  its opposition ban, Canada's Quebec symbols ruling, Taiwan's local
+  elections, Baghdad's Kurdish-oil takeover, and the stalled Israeli
+  coalition talks.
 - **Economy & markets:** Shanghai +3.74%, Hang Seng +3.32%, the U.S. trade
   deficit at $149.5bn, Nvidia's CEO returns, Tokyo inflation backing a BOJ
-  hike, Argentina's central-bank reform, UK migration at 77,000, record
-  Black Friday online spending.
+  hike, South Korea's rate rise to 3.25%, Argentina's central-bank reform,
+  UK migration at 77,000, record Black Friday online spending.
 - **Health, science, climate, disaster:** Congo's Ebola outbreak past
   12,000 cases, the twice-yearly HIV shot reaching Africa, the FCC
-  approving SpaceX's one-million-satellite plan, Earth above 2C of warming
-  for seven straight days, Thanksgiving storms, the Shakahola cult
-  convictions, the Bangkok oil blast, the Cairo tanker fire, and the UN's
-  hunger warning across 16 hotspots.
+  approving SpaceX's one-million-satellite plan, Hera's crater find on
+  Dimorphos, Earth above 2C of warming for seven straight days, Thanksgiving
+  storms, the Shakahola cult convictions, the Bangkok oil blast, the Cairo
+  tanker fire, and the UN's hunger warning across 16 hotspots.
 
 Every story was verified against a real news report published on
 27 November 2026 (sources: U.S. Central Command, BBC, Reuters, AP,
